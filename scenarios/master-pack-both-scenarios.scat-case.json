@@ -1,0 +1,212 @@
+{
+  "pack_type": "rootcause_scat_case_pack",
+  "exported_at": "2026-11-06T23:01:00.000Z",
+  "scenarios": [
+    {
+      "scenario_id": "custom-east-tn-plasma-security",
+      "title": "Case 04: East Tennessee Plasma Center — Armed Intruder & Tethered Donor Standoff",
+      "difficulty": "Intermediate",
+      "industry": "Healthcare / Biologics — Plasma Apheresis Center",
+      "location": "East Tennessee Donor Center — Intake Corridor & Donor Bay B (Bed 12 / Bed 14)",
+      "loss_category": "High-Potential Near Miss",
+      "severity_potential": "Catastrophic",
+      "author": "EHS & Physical Security Lead",
+      "created_at": "2026-11-06T21:56:00.000Z",
+      "isCustom": true,
+      "summary": "An unscreened individual bypassed intake through a propped badge-locked security door onto the active donor floor and held an immobilized apheresis donor at gunpoint. A Taser deployment caused an involuntary sympathetic firearm discharge into an adjacent empty bed before the suspect was subdued.",
+      "narrative": "At 10:15 AM at a plasma donation center in East Tennessee, an Unknown Individual (UI) walked into the public lobby. Although mildly disheveled, the UI appeared coherent to the front-desk receptionists. However, when directed to the initial intake booths, the UI darted down the side of the current donation queue, slipped through a badge-controlled security door that staff had propped open for throughput convenience, and ran out onto the active donor floor.\n\nOnce on the donor floor, the UI pulled a concealed handgun on an active donor (Donor A). Because Donor A was mid-donation with plasma collection and saline replacement lines actively cannulated in his veins, he was physically tethered to the apheresis machine and could not run or hide. A phlebotomy employee two beds over saw the weapon, immediately triggered her wearable panic button (carried by all staff) to alert site security, and initiated Emergency Stop procedures for the active donations while other staff cleared common areas of personnel and un-cannulated donors.\n\nWhile medical staff alerted police, a contracted site security officer entered the donation bay, shouted a verbal warning, and deployed his Taser (CEW). When the guard shouted, the UI looked toward the sound, shifting the muzzle of the handgun to the left toward an unoccupied donation bed (Bed 14)—which proved fortunate, as the Taser's neuromuscular impulse caused the UI's finger to convulsively pull the trigger, discharging a live round into the empty bed. The security officer immediately forced the UI onto his stomach and zip-tied his hands behind his back until police arrived. Remaining donors and staff were evacuated upon the all-clear. Police arrested the UI for unlawful discharge of a firearm and attempted murder; witness interviews revealed Donor A was the UI's brother, who had been caught sleeping with the UI's ex-wife.",
+      "evidenceClues": [
+        {
+          "category": "Scene Observation",
+          "text": "Ballistic inspection confirmed a single 9mm projectile struck the frame of unoccupied Bed 14 when the Taser impulse triggered involuntary muscle contraction in the shooter's hand.",
+          "hintDomino": "Contact"
+        },
+        {
+          "category": "Scene Observation",
+          "text": "CCTV footage showed the magnetic badge-locked security door separating the intake booths from the active donor floor had been propped open with a rubber wedge during the morning rush.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "Donor A remained immobilized in the direct line of fire because pressing 'Emergency Stop' only halted the apheresis peristaltic pumps; his venous needle and tubing remained physically tethered to the machine.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "The responding security officer deployed a Conducted Electrical Weapon (Taser) while the suspect had a loaded firearm in hand with his finger inside the trigger guard in an occupied clinical bay.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "Staff interviews revealed that wedging the intake-to-donor-floor security door open was a normalized daily workaround during peak morning intake to avoid repeated badge swipes.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Maintenance / Records",
+          "text": "The center's Emergency Action Plan (EAP) and apheresis SOP defined 'Emergency Machine Stop' for power/medical events, but had no rapid 'clamp-and-disconnect' breakaway procedure or mobile ballistic shielding for immobilized donors during an active threat.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Management System Audit",
+          "text": "The third-party security vendor procurement contract and post orders lacked clinical Use-of-Force rules of engagement regarding Taser-induced sympathetic trigger reflex against armed suspects.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Management System Audit",
+          "text": "While wearable panic buttons and common-area evacuation drills worked effectively, emergency drills had never simulated immobilized donors on the apheresis floor or audited door-ajar alarm compliance.",
+          "hintDomino": "Lack of Control (NAC)"
+        }
+      ],
+      "expectedContactCodes": [
+        "EC-02"
+      ],
+      "expectedImmediateCodes": [
+        "SA-04",
+        "SC-01",
+        "SA-08"
+      ],
+      "expectedBasicCodes": [
+        "JF-08",
+        "JF-06",
+        "JF-03",
+        "PF-04"
+      ],
+      "expectedNacCodes": [
+        {
+          "nacCode": "NAC-08",
+          "expectedPSC": [
+            "C"
+          ]
+        },
+        {
+          "nacCode": "NAC-04",
+          "expectedPSC": [
+            "S"
+          ]
+        },
+        {
+          "nacCode": "NAC-07",
+          "expectedPSC": [
+            "S"
+          ]
+        },
+        {
+          "nacCode": "NAC-12",
+          "expectedPSC": [
+            "S"
+          ]
+        }
+      ],
+      "debriefExplanation": "Even though the domestic motive originated outside the workplace, the facility's physical and procedural barriers determined whether the threat could reach the donor floor and how exposed Donor A remained. While the wearable panic button, common-area clearing, and the security officer's verbal distraction prevented a fatality, stopping at external blame misses critical systemic gaps: (1) normalized bypassing of the badge-locked security door between intake and the donor floor (SA-04 / JF-08 / NAC-08 [C]), (2) lack of a rapid clamp-and-disconnect emergency breakaway SOP for cannulated donors who cannot flee (SC-01 / JF-06 / NAC-04 [S]), and (3) contractor Use-of-Force training gaps regarding Taser-induced involuntary trigger contraction when a suspect's finger is on the trigger (SA-08 / JF-03 / NAC-12 [S])."
+    },
+    {
+      "scenario_id": "custom-sc-biopharma-vessel-a3",
+      "title": "Case 05: SC Biopharma — Vessel A3 Hot Alcohol Overfill & Burst Disk Release",
+      "difficulty": "Advanced",
+      "industry": "Biopharmaceutical Manufacturing — Cleanroom API / Solvent Recovery",
+      "location": "South Carolina Biopharma Plant — Control Room & Cleanroom Bay (Reactor Vessel A3)",
+      "loss_category": "Process Safety / Containment Breach",
+      "severity_potential": "Catastrophic",
+      "author": "PSM & Process Safety Engineering Lead",
+      "created_at": "2026-11-06T23:00:00.000Z",
+      "isCustom": true,
+      "summary": "During a 3:25 AM cleaning cycle with 250°F alcohol, an unsupervised 2-week trainee silenced a High Volume alarm while an unmonitored infeed valve stuck open. The burst disk ruptured at 2,000 gal, an un-MOC'd valve (32A) blocked emergency draining, and ERT entered a live flammable spill without a radio sit-rep.",
+      "narrative": "At 3:25 AM at a South Carolina biopharma manufacturing facility, Operator #1 heard an alarm in the control room for Reactor Vessel A3, a steam-and-cooling-looped vessel running a cleaning cycle with 250°F alcohol. Pulling up the alarm panel, Operator #1 saw a High Volume Limit alarm indicating Vessel A3 was overfilling. Operator #1 had only been on the job for 2 weeks, and his trainer (Operator #2) had stepped out to use the restroom. Operator #1 hit 'Clear' on the panel—silencing the alarm—while allowing the alcohol overfill condition to continue.\n\nAt 3:30 AM, Operator #2 returned from his break and immediately showed Operator #1 a cat video on his phone. The upset condition was forgotten while the alcohol infeed valve remained stuck partially open (this valve had no position monitoring, even though that gap had been flagged in a HAZOP study 2 years prior).\n\nAt 3:45 AM, the monitored burst disk on Vessel A3 ruptured, triggering a critical alarm. Operator #2 silenced the alarm and pulled up the A3 tank screen: the vessel held 2,000 gallons of alcohol at 250°F, far above cleaning-run volume. Operator #2 hit the E-stop and searched for the paper SOP book for Emergency Tank Draining. However, the SOP had not been updated in 5 years and omitted two downstream valves added later—including Valve 32A, installed for Quality testing without a formal MOC. Although Operator #2 shut off the steam heating, the bottom drain was deadheaded against closed Valve 32A.\n\nBy 3:50 AM, Vessel A3 reached 2,100 gallons. Although cooling (down to 175°F, still well above the alcohol flash point), liquid alcohol began pouring out of the burst rupture disk's open drip leg and running down the side of the tank onto the cleanroom floor. Floor LEL detectors went into alarm, alerting 3rd-shift Security and the Emergency Response Team (ERT). Operators #1 and #2 halted control room processes and evacuated per procedure, but both forgot to grab their emergency radio from its charging cradle or switch to the ERT channel.\n\nBecause no operator called in a sit-rep over the radio, ERT responders gowned up for the cleanroom assuming a faulty LEL sensor. Upon entering with gas meters, they encountered a steady stream of warm alcohol pouring from the burst disk with a 5–10 gallon pool spreading across the floor (fortunately within a Class I Div 1 rated bay). The ERT Lead ordered an immediate retreat to the control room and dispatched ERT #3 to the muster point to retrieve Operator #2. The ERT Lead spotted closed Valve 32A on the digital readout blocking the drain, but was untrained on the DCS controls and had to wait for Operator #2 to return and open Valve 32A. Once drained, ERT safely cleaned up the 15–20 gallon spill; residual outflow meter readings exposed the stuck infeed valve.",
+      "evidenceClues": [
+        {
+          "category": "Scene Observation",
+          "text": "15–20 gallons of hot alcohol (initially 250°F, cooled to 175°F—well above flash point) discharged through the ruptured burst disk's open drip leg down the exterior of Vessel A3 onto the Class I Div 1 cleanroom floor, triggering LEL alarms.",
+          "hintDomino": "Contact"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "At 3:25 AM, Operator #1 (on the job for only 2 weeks and left unsupervised while his trainer used the restroom) pressed 'Clear' on the Vessel A3 High Volume Limit alarm without stopping the feed, then got distracted at 3:30 AM when Operator #2 returned showing a cat video.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Maintenance / Records",
+          "text": "Post-incident outflow meter trends proved the alcohol infeed valve to Vessel A3 was mechanically stuck partially open and lacked closed-position limit switch monitoring.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "Operators #1 and #2 evacuated the control room without taking their emergency radio from the charging cradle, causing ERT to gown up and enter a live flammable spill zone assuming a false LEL sensor alarm.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Management System Audit",
+          "text": "A HAZOP study conducted 2 years prior had explicitly recommended adding valve-position monitoring on the Vessel A3 alcohol infeed valve, but the action item remained unclosed in the tracking backlog.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Maintenance / Records",
+          "text": "Downstream Valve 32A had been added for Quality testing without a Management of Change (MOC) update, and the paper Emergency Tank Draining SOP had not been revised in 5 years—leaving the bottom drain deadheaded during the emergency.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "When the ERT Lead reached the control room and identified closed Valve 32A on the DCS graphic, he could not open it to drain Vessel A3 because ERT leads were not trained or qualified on basic emergency DCS isolation controls.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Management System Audit",
+          "text": "Audits revealed three systemic control breakdowns: (1) MOC & PHA action-item closure governance (NAC-10 / NAC-05), (2) 5-year overdue critical SOP periodic review (NAC-04), and (3) trainee supervision & ERT radio/control-room coordination drills (NAC-02 / NAC-07).",
+          "hintDomino": "Lack of Control (NAC)"
+        }
+      ],
+      "expectedContactCodes": [
+        "EC-06",
+        "EC-07",
+        "EC-09"
+      ],
+      "expectedImmediateCodes": [
+        "SA-01",
+        "SA-04",
+        "SC-03",
+        "SC-06"
+      ],
+      "expectedBasicCodes": [
+        "PF-04",
+        "PF-05",
+        "JF-01",
+        "JF-02",
+        "JF-06"
+      ],
+      "expectedNacCodes": [
+        {
+          "nacCode": "NAC-10",
+          "expectedPSC": [
+            "S",
+            "C"
+          ]
+        },
+        {
+          "nacCode": "NAC-04",
+          "expectedPSC": [
+            "S"
+          ]
+        },
+        {
+          "nacCode": "NAC-02",
+          "expectedPSC": [
+            "S",
+            "C"
+          ]
+        },
+        {
+          "nacCode": "NAC-05",
+          "expectedPSC": [
+            "C"
+          ]
+        },
+        {
+          "nacCode": "NAC-07",
+          "expectedPSC": [
+            "C"
+          ]
+        }
+      ],
+      "debriefExplanation": "This near-catastrophic release illustrates classic Swiss-cheese barrier failure across operations, engineering, quality, and emergency response. Stopping at 'Operator #1 cleared the alarm and Operator #2 showed a cat video' misses why the vessel could overfill and why emergency draining failed: (1) an unclosed 2-year-old HAZOP action left the stuck alcohol infeed valve unmonitored (SC-03 / JF-02 / NAC-05 [C]), (2) Quality installed downstream Valve 32A without an MOC and the Emergency Draining SOP was 5 years out of date, deadheading the emergency drain (JF-02 / JF-06 / NAC-10 [C] / NAC-04 [S]), (3) burst disk effluent discharged to an open cleanroom drip leg rather than a closed catch tank (EC-06 / EC-07 / EC-09 / NAC-10 [S]), and (4) evacuating without the emergency radio sent ERT into a live >175°F alcohol vapor zone assuming a faulty sensor (NAC-07 [C])."
+    }
+  ]
+}

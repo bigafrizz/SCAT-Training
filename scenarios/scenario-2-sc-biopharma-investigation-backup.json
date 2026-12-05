@@ -1,0 +1,209 @@
+{
+  "exported_at": "2026-11-06T23:00:00.000Z",
+  "scat_investigations": [
+    {
+      "investigation_id": "scat-sc-biopharma-a3-02",
+      "title": "SC Biopharma — Reactor Vessel A3 Hot Alcohol Overfill & Burst Disk Release",
+      "incident_date": "2026-11-06",
+      "location": "South Carolina Biopharma Facility — Control Room & Cleanroom Bay (Vessel A3)",
+      "investigator": "PSM & EHS Root Cause Investigation Team",
+      "loss_category": "Process Safety / Containment Breach",
+      "severity_potential": "Catastrophic",
+      "event_description": "At 3:25 AM during a 250°F alcohol cleaning cycle on Reactor Vessel A3, a High Volume Limit alarm activated. Operator #1 (2 weeks on the job, left alone while his trainer Operator #2 was in the restroom) hit 'Clear' on the panel, silencing the alarm while an unmonitored alcohol infeed valve remained stuck partially open. At 3:30 AM, Operator #2 returned and showed Operator #1 a cat video, and the upset was forgotten. At 3:45 AM, Vessel A3's monitored burst disk ruptured at 2,000 gallons (250°F). Operator #2 hit the E-stop and turned off heating, but could not drain the vessel because the 5-year-old Emergency Draining SOP omitted two downstream valves—including closed Valve 32A, added for Quality testing without an MOC. By 3:50 AM, volume reached 2,100 gallons (175°F, above flash point) and alcohol poured down the vessel exterior onto the Class I Div 1 cleanroom floor, triggering LEL alarms. Operators #1 & #2 evacuated without their emergency radio. Receiving no radio sit-rep, ERT gowned up and entered assuming a faulty sensor, found a 5–10 gallon spreading pool, retreated to the control room, and had to fetch Operator #2 from the muster point because the ERT Lead was untrained on the DCS screen to open Valve 32A. Total spill reached 15–20 gallons before safe drain and cleanup.",
+      "contact_codes": [
+        "EC-06",
+        "EC-07",
+        "EC-09"
+      ],
+      "immediate_cause_codes": [
+        "SA-01",
+        "SA-04",
+        "SC-03",
+        "SC-06"
+      ],
+      "immediate_notes": {
+        "SA-01": "Operator #1 (only 2 weeks on the job) was left unsupervised at the control console during an active 250°F solvent cycle and acknowledged/cleared a critical High Volume Limit alarm without authority or understanding.",
+        "SA-04": "Clearing/silencing the 3:25 AM High Volume Limit alarm without isolating the alcohol infeed, compounded by smartphone distraction (cat video) at 3:30 AM.",
+        "SC-03": "Alcohol infeed valve to Vessel A3 was mechanically stuck partially open and lacked valve-position limit-switch feedback.",
+        "SC-06": "15–20 gallons of hot alcohol (175°F–250°F, well above flash point) discharged from the ruptured burst disk down the tank exterior onto the cleanroom floor while ERT entered without a radio sit-rep."
+      },
+      "basic_cause_codes": [
+        "PF-04",
+        "PF-05",
+        "JF-01",
+        "JF-02",
+        "JF-06"
+      ],
+      "basic_notes": {
+        "PF-04": "3:25 AM night-shift vigilance degradation and personal smartphone distraction (cat video) caused both operators to overlook the active overfill condition and forget the emergency radio during evacuation.",
+        "PF-05": "Trainee Operator #1 lacked knowledge of high-level alarm escalation rules; ERT Lead lacked training on emergency DCS drain screen operation (opening Valve 32A).",
+        "JF-01": "Inadequate trainer oversight: Operator #2 left an unqualified 2-week trainee alone on an active hot-solvent reactor console and introduced personal phone distraction upon returning from break.",
+        "JF-02": "Three engineering/MOC gaps: (1) Quality installed downstream Valve 32A without an MOC, deadheading the emergency drain; (2) Vessel A3 burst disk vented to an open drip leg instead of a closed blowdown catch tank; (3) a 2-year-old HAZOP action to add infeed valve position monitoring was never implemented.",
+        "JF-06": "The paper Emergency Tank Draining SOP had not been updated in 5 years and omitted two downstream valves (including Valve 32A)."
+      },
+      "control_needs": [
+        {
+          "nacCode": "NAC-10",
+          "failures": [
+            "S",
+            "C"
+          ],
+          "correctiveAction": "1) Pipe Vessel A3 burst disk discharge to a closed, nitrogen-inerted blowdown catch tank. 2) Install position feedback & automated High-High Level interlock on the alcohol infeed valve to close feed automatically. 3) Enforce strict MOC gatekeeping on all Quality/sampling piping additions (Valve 32A).",
+          "owner": "Process Safety Engineering & Facilities Director",
+          "dueDate": "2026-12-15"
+        },
+        {
+          "nacCode": "NAC-04",
+          "failures": [
+            "S"
+          ],
+          "correctiveAction": "Immediately update Vessel A3 Emergency Tank Draining SOP and P&IDs to include Valve 32A and the second downstream valve; implement an automated DCS 'One-Button Emergency Dump' sequence and enforce a 2-year periodic SOP walkdown cycle.",
+          "owner": "Manufacturing Operations & QA Documentation Lead",
+          "dueDate": "2026-11-25"
+        },
+        {
+          "nacCode": "NAC-05",
+          "failures": [
+            "C"
+          ],
+          "correctiveAction": "Audit all open PHA/HAZOP action items plant-wide (including the 2-year-old Vessel A3 infeed valve monitoring recommendation) and escalate any item >90 days past due to Site Leadership with mandatory interim risk controls.",
+          "owner": "Site PSM Coordinator",
+          "dueDate": "2026-12-01"
+        },
+        {
+          "nacCode": "NAC-02",
+          "failures": [
+            "S",
+            "C"
+          ],
+          "correctiveAction": "1) Prohibit uncertified trainees (<90 days) from solo control-room coverage and restrict DCS Critical Alarm 'Clear' permissions to qualified operators. 2) Cross-train ERT Leads on DCS Emergency Drain / Safe-State screens.",
+          "owner": "Operations Training Manager & ERT Commander",
+          "dueDate": "2026-12-10"
+        },
+        {
+          "nacCode": "NAC-07",
+          "failures": [
+            "C"
+          ],
+          "correctiveAction": "Mount high-visibility emergency radio tether/exit-door alarm reminders at the control room exit and update ERT SOP so responders verify DCS trends from the control room before gowning into any cleanroom with an active LEL alarm.",
+          "owner": "ERT Commander & EHS Lead",
+          "dueDate": "2026-12-05"
+        }
+      ],
+      "status": "Action Required",
+      "created_at": "2026-11-06T23:00:00.000Z",
+      "updated_at": "2026-11-06T23:00:00.000Z"
+    }
+  ],
+  "custom_scenarios": [
+    {
+      "scenario_id": "custom-sc-biopharma-vessel-a3",
+      "title": "Case 05: SC Biopharma — Vessel A3 Hot Alcohol Overfill & Burst Disk Release",
+      "difficulty": "Advanced",
+      "industry": "Biopharmaceutical Manufacturing — Cleanroom API / Solvent Recovery",
+      "location": "South Carolina Biopharma Plant — Control Room & Cleanroom Bay (Reactor Vessel A3)",
+      "loss_category": "Process Safety / Containment Breach",
+      "severity_potential": "Catastrophic",
+      "author": "PSM & Process Safety Engineering Lead",
+      "created_at": "2026-11-06T23:00:00.000Z",
+      "isCustom": true,
+      "summary": "During a 3:25 AM cleaning cycle with 250°F alcohol, an unsupervised 2-week trainee silenced a High Volume alarm while an unmonitored infeed valve stuck open. The burst disk ruptured at 2,000 gal, an un-MOC'd valve (32A) blocked emergency draining, and ERT entered a live flammable spill without a radio sit-rep.",
+      "narrative": "At 3:25 AM at a South Carolina biopharma manufacturing facility, Operator #1 heard an alarm in the control room for Reactor Vessel A3, a steam-and-cooling-looped vessel running a cleaning cycle with 250°F alcohol. Pulling up the alarm panel, Operator #1 saw a High Volume Limit alarm indicating Vessel A3 was overfilling. Operator #1 had only been on the job for 2 weeks, and his trainer (Operator #2) had stepped out to use the restroom. Operator #1 hit 'Clear' on the panel—silencing the alarm—while allowing the alcohol overfill condition to continue.\n\nAt 3:30 AM, Operator #2 returned from his break and immediately showed Operator #1 a cat video on his phone. The upset condition was forgotten while the alcohol infeed valve remained stuck partially open (this valve had no position monitoring, even though that gap had been flagged in a HAZOP study 2 years prior).\n\nAt 3:45 AM, the monitored burst disk on Vessel A3 ruptured, triggering a critical alarm. Operator #2 silenced the alarm and pulled up the A3 tank screen: the vessel held 2,000 gallons of alcohol at 250°F, far above cleaning-run volume. Operator #2 hit the E-stop and searched for the paper SOP book for Emergency Tank Draining. However, the SOP had not been updated in 5 years and omitted two downstream valves added later—including Valve 32A, installed for Quality testing without a formal MOC. Although Operator #2 shut off the steam heating, the bottom drain was deadheaded against closed Valve 32A.\n\nBy 3:50 AM, Vessel A3 reached 2,100 gallons. Although cooling (down to 175°F, still well above the alcohol flash point), liquid alcohol began pouring out of the burst rupture disk's open drip leg and running down the side of the tank onto the cleanroom floor. Floor LEL detectors went into alarm, alerting 3rd-shift Security and the Emergency Response Team (ERT). Operators #1 and #2 halted control room processes and evacuated per procedure, but both forgot to grab their emergency radio from its charging cradle or switch to the ERT channel.\n\nBecause no operator called in a sit-rep over the radio, ERT responders gowned up for the cleanroom assuming a faulty LEL sensor. Upon entering with gas meters, they encountered a steady stream of warm alcohol pouring from the burst disk with a 5–10 gallon pool spreading across the floor (fortunately within a Class I Div 1 rated bay). The ERT Lead ordered an immediate retreat to the control room and dispatched ERT #3 to the muster point to retrieve Operator #2. The ERT Lead spotted closed Valve 32A on the digital readout blocking the drain, but was untrained on the DCS controls and had to wait for Operator #2 to return and open Valve 32A. Once drained, ERT safely cleaned up the 15–20 gallon spill; residual outflow meter readings exposed the stuck infeed valve.",
+      "evidenceClues": [
+        {
+          "category": "Scene Observation",
+          "text": "15–20 gallons of hot alcohol (initially 250°F, cooled to 175°F—well above flash point) discharged through the ruptured burst disk's open drip leg down the exterior of Vessel A3 onto the Class I Div 1 cleanroom floor, triggering LEL alarms.",
+          "hintDomino": "Contact"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "At 3:25 AM, Operator #1 (on the job for only 2 weeks and left unsupervised while his trainer used the restroom) pressed 'Clear' on the Vessel A3 High Volume Limit alarm without stopping the feed, then got distracted at 3:30 AM when Operator #2 returned showing a cat video.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Maintenance / Records",
+          "text": "Post-incident outflow meter trends proved the alcohol infeed valve to Vessel A3 was mechanically stuck partially open and lacked closed-position limit switch monitoring.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "Operators #1 and #2 evacuated the control room without taking their emergency radio from the charging cradle, causing ERT to gown up and enter a live flammable spill zone assuming a false LEL sensor alarm.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Management System Audit",
+          "text": "A HAZOP study conducted 2 years prior had explicitly recommended adding valve-position monitoring on the Vessel A3 alcohol infeed valve, but the action item remained unclosed in the tracking backlog.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Maintenance / Records",
+          "text": "Downstream Valve 32A had been added for Quality testing without a Management of Change (MOC) update, and the paper Emergency Tank Draining SOP had not been revised in 5 years—leaving the bottom drain deadheaded during the emergency.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "When the ERT Lead reached the control room and identified closed Valve 32A on the DCS graphic, he could not open it to drain Vessel A3 because ERT leads were not trained or qualified on basic emergency DCS isolation controls.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Management System Audit",
+          "text": "Audits revealed three systemic control breakdowns: (1) MOC & PHA action-item closure governance (NAC-10 / NAC-05), (2) 5-year overdue critical SOP periodic review (NAC-04), and (3) trainee supervision & ERT radio/control-room coordination drills (NAC-02 / NAC-07).",
+          "hintDomino": "Lack of Control (NAC)"
+        }
+      ],
+      "expectedContactCodes": [
+        "EC-06",
+        "EC-07",
+        "EC-09"
+      ],
+      "expectedImmediateCodes": [
+        "SA-01",
+        "SA-04",
+        "SC-03",
+        "SC-06"
+      ],
+      "expectedBasicCodes": [
+        "PF-04",
+        "PF-05",
+        "JF-01",
+        "JF-02",
+        "JF-06"
+      ],
+      "expectedNacCodes": [
+        {
+          "nacCode": "NAC-10",
+          "expectedPSC": [
+            "S",
+            "C"
+          ]
+        },
+        {
+          "nacCode": "NAC-04",
+          "expectedPSC": [
+            "S"
+          ]
+        },
+        {
+          "nacCode": "NAC-02",
+          "expectedPSC": [
+            "S",
+            "C"
+          ]
+        },
+        {
+          "nacCode": "NAC-05",
+          "expectedPSC": [
+            "C"
+          ]
+        },
+        {
+          "nacCode": "NAC-07",
+          "expectedPSC": [
+            "C"
+          ]
+        }
+      ],
+      "debriefExplanation": "This near-catastrophic release illustrates classic Swiss-cheese barrier failure across operations, engineering, quality, and emergency response. Stopping at 'Operator #1 cleared the alarm and Operator #2 showed a cat video' misses why the vessel could overfill and why emergency draining failed: (1) an unclosed 2-year-old HAZOP action left the stuck alcohol infeed valve unmonitored (SC-03 / JF-02 / NAC-05 [C]), (2) Quality installed downstream Valve 32A without an MOC and the Emergency Draining SOP was 5 years out of date, deadheading the emergency drain (JF-02 / JF-06 / NAC-10 [C] / NAC-04 [S]), (3) burst disk effluent discharged to an open cleanroom drip leg rather than a closed catch tank (EC-06 / EC-07 / EC-09 / NAC-10 [S]), and (4) evacuating without the emergency radio sent ERT into a live >175°F alcohol vapor zone assuming a faulty sensor (NAC-07 [C])."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "pack_type": "rootcause_scat_case_pack",
+  "exported_at": "2026-11-06T21:56:00.000Z",
+  "scenarios": [
+    {
+      "scenario_id": "custom-east-tn-plasma-security",
+      "title": "Case 04: East Tennessee Plasma Center — Armed Intruder & Tethered Donor Standoff",
+      "difficulty": "Intermediate",
+      "industry": "Healthcare / Biologics — Plasma Apheresis Center",
+      "location": "East Tennessee Donor Center — Intake Corridor & Donor Bay B (Bed 12 / Bed 14)",
+      "loss_category": "High-Potential Near Miss",
+      "severity_potential": "Catastrophic",
+      "author": "EHS & Physical Security Lead",
+      "created_at": "2026-11-06T21:56:00.000Z",
+      "isCustom": true,
+      "summary": "An unscreened individual bypassed intake through a propped badge-locked security door onto the active donor floor and held an immobilized apheresis donor at gunpoint. A Taser deployment caused an involuntary sympathetic firearm discharge into an adjacent empty bed before the suspect was subdued.",
+      "narrative": "At 10:15 AM at a plasma donation center in East Tennessee, an Unknown Individual (UI) walked into the public lobby. Although mildly disheveled, the UI appeared coherent to the front-desk receptionists. However, when directed to the initial intake booths, the UI darted down the side of the current donation queue, slipped through a badge-controlled security door that staff had propped open for throughput convenience, and ran out onto the active donor floor.\n\nOnce on the donor floor, the UI pulled a concealed handgun on an active donor (Donor A). Because Donor A was mid-donation with plasma collection and saline replacement lines actively cannulated in his veins, he was physically tethered to the apheresis machine and could not run or hide. A phlebotomy employee two beds over saw the weapon, immediately triggered her wearable panic button (carried by all staff) to alert site security, and initiated Emergency Stop procedures for the active donations while other staff cleared common areas of personnel and un-cannulated donors.\n\nWhile medical staff alerted police, a contracted site security officer entered the donation bay, shouted a verbal warning, and deployed his Taser (CEW). When the guard shouted, the UI looked toward the sound, shifting the muzzle of the handgun to the left toward an unoccupied donation bed (Bed 14)—which proved fortunate, as the Taser's neuromuscular impulse caused the UI's finger to convulsively pull the trigger, discharging a live round into the empty bed. The security officer immediately forced the UI onto his stomach and zip-tied his hands behind his back until police arrived. Remaining donors and staff were evacuated upon the all-clear. Police arrested the UI for unlawful discharge of a firearm and attempted murder; witness interviews revealed Donor A was the UI's brother, who had been caught sleeping with the UI's ex-wife.",
+      "evidenceClues": [
+        {
+          "category": "Scene Observation",
+          "text": "Ballistic inspection confirmed a single 9mm projectile struck the frame of unoccupied Bed 14 when the Taser impulse triggered involuntary muscle contraction in the shooter's hand.",
+          "hintDomino": "Contact"
+        },
+        {
+          "category": "Scene Observation",
+          "text": "CCTV footage showed the magnetic badge-locked security door separating the intake booths from the active donor floor had been propped open with a rubber wedge during the morning rush.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "Donor A remained immobilized in the direct line of fire because pressing 'Emergency Stop' only halted the apheresis peristaltic pumps; his venous needle and tubing remained physically tethered to the machine.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "The responding security officer deployed a Conducted Electrical Weapon (Taser) while the suspect had a loaded firearm in hand with his finger inside the trigger guard in an occupied clinical bay.",
+          "hintDomino": "Immediate Cause"
+        },
+        {
+          "category": "Witness / Interview",
+          "text": "Staff interviews revealed that wedging the intake-to-donor-floor security door open was a normalized daily workaround during peak morning intake to avoid repeated badge swipes.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Maintenance / Records",
+          "text": "The center's Emergency Action Plan (EAP) and apheresis SOP defined 'Emergency Machine Stop' for power/medical events, but had no rapid 'clamp-and-disconnect' breakaway procedure or mobile ballistic shielding for immobilized donors during an active threat.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Management System Audit",
+          "text": "The third-party security vendor procurement contract and post orders lacked clinical Use-of-Force rules of engagement regarding Taser-induced sympathetic trigger reflex against armed suspects.",
+          "hintDomino": "Basic Cause"
+        },
+        {
+          "category": "Management System Audit",
+          "text": "While wearable panic buttons and common-area evacuation drills worked effectively, emergency drills had never simulated immobilized donors on the apheresis floor or audited door-ajar alarm compliance.",
+          "hintDomino": "Lack of Control (NAC)"
+        }
+      ],
+      "expectedContactCodes": [
+        "EC-02"
+      ],
+      "expectedImmediateCodes": [
+        "SA-04",
+        "SC-01",
+        "SA-08"
+      ],
+      "expectedBasicCodes": [
+        "JF-08",
+        "JF-06",
+        "JF-03",
+        "PF-04"
+      ],
+      "expectedNacCodes": [
+        {
+          "nacCode": "NAC-08",
+          "expectedPSC": [
+            "C"
+          ]
+        },
+        {
+          "nacCode": "NAC-04",
+          "expectedPSC": [
+            "S"
+          ]
+        },
+        {
+          "nacCode": "NAC-07",
+          "expectedPSC": [
+            "S"
+          ]
+        },
+        {
+          "nacCode": "NAC-12",
+          "expectedPSC": [
+            "S"
+          ]
+        }
+      ],
+      "debriefExplanation": "Even though the domestic motive originated outside the workplace, the facility's physical and procedural barriers determined whether the threat could reach the donor floor and how exposed Donor A remained. While the wearable panic button, common-area clearing, and the security officer's verbal distraction prevented a fatality, stopping at external blame misses critical systemic gaps: (1) normalized bypassing of the badge-locked security door between intake and the donor floor (SA-04 / JF-08 / NAC-08 [C]), (2) lack of a rapid clamp-and-disconnect emergency breakaway SOP for cannulated donors who cannot flee (SC-01 / JF-06 / NAC-04 [S]), and (3) contractor Use-of-Force training gaps regarding Taser-induced involuntary trigger contraction when a suspect's finger is on the trigger (SA-08 / JF-03 / NAC-12 [S])."
+    }
+  ]
+}
